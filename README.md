@@ -4,9 +4,9 @@
 
 **SEND MORE MEN · Windows · Steam 1.11.3 · Single-player Custom Battle**
 
-Send more men? We sent two helicopters. Then the tanks got up and started walking.
+I called it Steel Tide. Of the nine vehicles I made, only two have tracks. Five have legs.
 
-Steel Tide adds nine vehicle types to the Modern roster. The default army starts with ten vehicles. Watch the hover tank skim over the grass, follow the walkers at ground level, or wait for the back of the tracked carrier to open. Three more soldiers are coming along for the ride.
+The default army has one of everything, plus a second helicopter. The tracked IFV carries three soldiers who get out a few seconds into the battle. You can give them orders separately, even if the vehicle is destroyed.
 
 ## Install or update
 
@@ -40,7 +40,7 @@ To uninstall, close the game and run the installer with option **2**. Keep the b
 
 **[下载钢铁洪流 v1.9.1](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.1/Steel-Tide-v1.9.1.zip)**  ·  [文件校验](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.1/Steel-Tide-v1.9.1.zip.sha256)  ·  [订阅工坊编队](https://steamcommunity.com/sharedfiles/filedetails/?id=3856058752)
 
-说好了再派点人手，怎么来了两架直升机？等等，后面那辆坦克怎么还长腿了？
+这次做了个新阵营，叫「钢铁洪流」。做完一数，9 种载具里正经装履带的就两种，倒是有 5 种长了腿。
 
 本模组适用于 Windows 上的 Steam 版《SEND MORE MEN》**1.11.3**，仅限单机自定义战斗。**订阅只包含编队，请先安装模组。** 单独使用无需订阅，也不依赖其他模组。
 
