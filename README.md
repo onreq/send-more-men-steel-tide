@@ -1,18 +1,24 @@
 # Steel Tide
 
-**[Download Steel-Tide-v1.9.1.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.1/Steel-Tide-v1.9.1.zip)**  ·  [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.1/Steel-Tide-v1.9.1.zip.sha256)  ·  [Steam Workshop army](https://steamcommunity.com/sharedfiles/filedetails/?id=3856058752)  ·  [中文安装说明](#中文安装说明)
-
-**SEND MORE MEN · Windows · Steam 1.11.3 · Single-player Custom Battle**
-
 Steel Tide adds attack helicopters, tracked infantry fighting vehicles and a new main battle tank to SEND MORE MEN.  
 The sci-fi vehicles bring even more firepower! Alongside the hover tank, there's a four-legged howitzer, a six-legged siege cannon and a walking rocket pod.
 
+[Steam Workshop army](https://steamcommunity.com/sharedfiles/filedetails/?id=3856058752) · [中文安装说明](#中文安装说明)
+
+## Downloads
+
+**Windows · Single-player Custom Battle.** Match the ZIP to your Steam game version. A Workshop subscription gives you the formation only.
+
+| Steam 游戏版本 / Game version | 下载 / Download | 校验 / Checksum |
+| --- | --- | --- |
+| **1.11.5** | [Steel-Tide-v1.9.3.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.3/Steel-Tide-v1.9.3.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.3/Steel-Tide-v1.9.3.zip.sha256) |
+| 1.11.4 | [Steel-Tide-v1.9.2.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.2/Steel-Tide-v1.9.2.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.2/Steel-Tide-v1.9.2.zip.sha256) |
+| 1.11.3 | [Steel-Tide-v1.9.1.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.1/Steel-Tide-v1.9.1.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.1/Steel-Tide-v1.9.1.zip.sha256) |
+
 ## Install or update
 
-**Install the ZIP first.** A Steam Workshop subscription gives you the formation only. You can play Steel Tide without subscribing or installing any other mod.
-
-1. Close the game and check that you have version **1.11.3**. Install [Node.js 22 or later](https://nodejs.org/en/download).
-2. [Download the player ZIP](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.1/Steel-Tide-v1.9.1.zip) and extract the entire archive. Open the `Steel-Tide` folder. Keep `src` and `tools` next to `Install-or-Restore.cmd`.
+1. Close the game and install [Node.js 22 or later](https://nodejs.org/en/download).
+2. Extract the entire ZIP from the table above. Open the `Steel-Tide` folder. Keep `src` and `tools` next to `Install-or-Restore.cmd`.
 3. Run `Install-or-Restore.cmd`. Press **3** for an optional compatibility check. Reopen it and press **1** to install or update.
 4. Launch **Custom Battle → Change Army → Modern → STEEL TIDE**. To load the [Workshop preset](https://steamcommunity.com/sharedfiles/filedetails/?id=3856058752), subscribe and select **Workshop → STEEL TIDE** under Change Army.
 
@@ -31,26 +37,26 @@ To uninstall, close the game and run the installer with option **2**. Keep the b
 | Four legs | 200 mm Quadruped, Quad AA Walker, Twin Rotary Walker |
 | Six legs | Siege Hexapod, Rocket Hexapod |
 
-**New in v1.9.1** · The Rocket Hexapod joins the roster. Add it manually to an older saved army or load the new formation. The preset uses 13 population slots, including three for the carrier's passengers.
+Keep your existing Workshop subscription. The preset uses 13 population slots, including three for the carrier’s passengers.
 
 ![Six-legged walker in a single-player Custom Battle](images/hexapod.png)
 
 ## 中文安装说明
 
-**[下载钢铁洪流 v1.9.1](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.1/Steel-Tide-v1.9.1.zip)**  ·  [文件校验](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.1/Steel-Tide-v1.9.1.zip.sha256)  ·  [订阅工坊编队](https://steamcommunity.com/sharedfiles/filedetails/?id=3856058752)
-
 「钢铁洪流」为《SEND MORE MEN》增加了武装直升机、履带步兵战车，以及全新的主战坦克。  
 同时还带来了多种火力配置各异的科幻载具！  
 除了悬浮坦克，还有能自己走动的榴弹炮、攻城炮和火箭巢！
 
-本模组适用于 Windows 上的 Steam 版《SEND MORE MEN》**1.11.3**，仅限单机自定义战斗。**订阅只包含编队，请先安装模组。** 单独使用无需订阅，也不依赖其他模组。
+本模组适用于 Windows Steam 版单机自定义战斗。请按[下载表](#downloads)选择安装包。游戏 **1.11.5** 对应 **v1.9.3**，**1.11.4** 对应 **v1.9.2**。
+
+[工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3856058752)只包含编队，请先安装模组。单独使用无需订阅，也不依赖其他模组。
 
 1. 退出游戏，安装 [Node.js 22 或更高版本](https://nodejs.org/zh-cn/download)。
-2. 下载本页的 `Steel-Tide-v1.9.1.zip` 并完整解压。打开 `Steel-Tide` 文件夹，保留里面的 `src` 和 `tools`。
+2. 完整解压对应的 ZIP，打开 `Steel-Tide` 文件夹，保留里面的 `src` 和 `tools`。
 3. 双击 `Install-or-Restore.cmd`，按 **1** 安装或更新。也可以先按 **3** 检查兼容性，再重新打开安装程序。找不到游戏时，将包含 `SendMoreMen.exe` 的游戏文件夹拖到安装脚本上。
 4. 进入「自定义战斗 → 更换军队 → 现代 → 钢铁洪流」。已订阅的编队可在「更换军队 → 创意工坊 → STEEL TIDE」中选择。
 
-这支编队包含全部 9 种载具，开局共 10 台。履带步兵战车还会带来 3 名步兵，整支编队占 13 个人口位。**v1.9.1 新增六足火箭巢**，旧编队可在自定义兵种中手动添加。更多介绍见压缩包中的 `Guide-ZH.txt`。
+这支编队包含全部 9 种载具，开局共 10 台。履带步兵战车还会带来 3 名步兵，整支编队占 13 个人口位。更新模组后无需重新订阅。更多介绍见压缩包中的 `Guide-ZH.txt`。
 
 卸载时退出游戏，再运行脚本按 **2**。请保留游戏 `resources` 文件夹中的备份。游戏更新后请使用对应版本的模组，避免跨版本恢复旧备份。
 
