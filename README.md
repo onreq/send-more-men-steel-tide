@@ -1,3 +1,5 @@
+<img align="right" src="images/steel-tide.jpg" width="200" alt="Steel Tide · All nine vehicles">
+
 # Steel Tide
 
 Steel Tide adds attack helicopters, tracked infantry fighting vehicles and a new main battle tank to SEND MORE MEN.  
@@ -11,7 +13,8 @@ The sci-fi vehicles bring even more firepower! Alongside the hover tank, there's
 
 | Steam 游戏版本 / Game version | 下载 / Download | 校验 / Checksum |
 | --- | --- | --- |
-| **1.11.5** | [Steel-Tide-v1.9.3.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.3/Steel-Tide-v1.9.3.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.3/Steel-Tide-v1.9.3.zip.sha256) |
+| **1.11.7** | [Steel-Tide-v1.9.4.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.4/Steel-Tide-v1.9.4.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.4/Steel-Tide-v1.9.4.zip.sha256) |
+| 1.11.5 | [Steel-Tide-v1.9.3.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.3/Steel-Tide-v1.9.3.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.3/Steel-Tide-v1.9.3.zip.sha256) |
 | 1.11.4 | [Steel-Tide-v1.9.2.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.2/Steel-Tide-v1.9.2.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.2/Steel-Tide-v1.9.2.zip.sha256) |
 | 1.11.3 | [Steel-Tide-v1.9.1.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.1/Steel-Tide-v1.9.1.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.1/Steel-Tide-v1.9.1.zip.sha256) |
 
@@ -47,7 +50,7 @@ Keep your existing Workshop subscription. The preset uses 13 population slots, i
 同时还带来了多种火力配置各异的科幻载具！  
 除了悬浮坦克，还有能自己走动的榴弹炮、攻城炮和火箭巢！
 
-本模组适用于 Windows Steam 版单机自定义战斗。请按[下载表](#downloads)选择安装包。游戏 **1.11.5** 对应 **v1.9.3**，**1.11.4** 对应 **v1.9.2**。
+本模组适用于 Windows Steam 版单机自定义战斗。请按[下载表](#downloads)选择安装包。游戏更新到 **1.11.7** 后，请安装 **v1.9.4**，原有工坊编队可继续使用。
 
 [工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3856058752)只包含编队，请先安装模组。单独使用无需订阅，也不依赖其他模组。
 
