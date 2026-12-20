@@ -13,13 +13,14 @@ The sci-fi vehicles bring even more firepower! Alongside the hover tank, there's
 
 **Windows · Single-player Custom Battle.** Match the ZIP to your Steam game version. A Workshop subscription gives you the formation only.
 
-**v1.9.10 for Steam 1.12.0** — Close the game and reinstall with the new ZIP after the game update. Keep your Workshop subscription. All nine vehicles retain their point costs and the Quad AA Walker keeps the tracking fix from v1.9.7.
+**v1.9.11 for Steam 1.12.1** — Close the game and reinstall with the new ZIP after the game update. Keep your Workshop subscription. All nine vehicles keep their point costs. Crews switch targets when enemies disappear into deep water, blend into the terrain or burrow underground. Shells already in flight can still hit the area.
 
 This download also includes the v1.9.6 formation fix. The army summary now counts Steel Tide vehicles correctly, and the game checks the units actually deployed when assessing anti-armor capability. If an older version reset a unit count to zero, add that unit back in the editor.
 
 | Steam 游戏版本 / Game version | 下载 / Download | 校验 / Checksum |
 | --- | --- | --- |
-| **1.12.0** | [Steel-Tide-v1.9.10.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.10/Steel-Tide-v1.9.10.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.10/Steel-Tide-v1.9.10.zip.sha256) |
+| **1.12.1** | [Steel-Tide-v1.9.11.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.11/Steel-Tide-v1.9.11.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.11/Steel-Tide-v1.9.11.zip.sha256) |
+| 1.12.0 | [Steel-Tide-v1.9.10.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.10/Steel-Tide-v1.9.10.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.10/Steel-Tide-v1.9.10.zip.sha256) |
 | 1.11.11 | [Steel-Tide-v1.9.9.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.9/Steel-Tide-v1.9.9.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.9/Steel-Tide-v1.9.9.zip.sha256) |
 | 1.11.8 | [Steel-Tide-v1.9.8.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.8/Steel-Tide-v1.9.8.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.8/Steel-Tide-v1.9.8.zip.sha256) |
 | 1.11.7 | [Steel-Tide-v1.9.7.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.7/Steel-Tide-v1.9.7.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.7/Steel-Tide-v1.9.7.zip.sha256) |
@@ -59,7 +60,7 @@ Keep your existing Workshop subscription. The preset uses 13 population slots, i
 同时还带来了多种火力配置各异的科幻载具！  
 除了悬浮坦克，还有能自己走动的榴弹炮、攻城炮和火箭巢！
 
-本模组适用于 Windows Steam 版单机自定义战斗。请按[下载表](#downloads)选择安装包。游戏 **1.12.0** 对应 **v1.9.10**。
+本模组适用于 Windows Steam 版单机自定义战斗。请按[下载表](#downloads)选择安装包。游戏 **1.12.1** 对应 **v1.9.11**。
 
 **语言支持**　9 种载具的名称、技能说明和胜负提示随游戏语言显示简体中文或英文。安装器菜单、校验结果和报错均有中英文。
 
@@ -74,6 +75,7 @@ Keep your existing Workshop subscription. The preset uses 13 population slots, i
 
 ### 更新记录
 
+- **v1.9.11** 适配游戏 1.12.1。9 种载具的点数不变。蛙人潜入深水、蜥蜴人静止隐蔽，或是地精钻入地下时，载具会按原版视野规则重新选目标。已经出膛的炮弹仍会落地爆炸。
 - **v1.9.10** 适配游戏 1.12.0。更新游戏后，请用上表的新版安装包重新安装。9 种载具的点数和编队保持不变。
 
 - **v1.9.9** 适配游戏 1.11.11。更新游戏后，请用上表的新版安装包重新安装。9 种载具的点数和编队保持不变。
