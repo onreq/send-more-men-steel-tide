@@ -13,13 +13,13 @@ The sci-fi vehicles bring even more firepower! Alongside the hover tank, there's
 
 **Windows · Single-player Custom Battle.** Match the ZIP to your Steam game version. A Workshop subscription gives you the formation only.
 
-**v1.9.14 for Steam 1.12.5** — Close the game and reinstall with the new ZIP after the game update. Keep your Workshop subscription. With Limited Ammo on, the three soldiers who dismount from the IFV carry 120 rounds each. Tanks, walkers and helicopters keep their usual reload cycles.
+**v1.9.15 for Steam 1.12.6** — Close the game and reinstall with the new ZIP after the game update. Keep your Workshop subscription. Helicopters count toward the field limit and the starting force. With only helicopters on the field, reserves still wait for their assigned trigger. With Limited Ammo on, the three soldiers who dismount from the IFV carry 120 rounds each. Tanks, walkers and helicopters keep their usual reload cycles.
 
 The army summary now counts Steel Tide vehicles correctly, and the game checks the units actually deployed when assessing anti-armor capability. If an older version reset a unit count to zero, add that unit back in the editor.
 
 | Steam 游戏版本 / Game version | 下载 / Download | 校验 / Checksum |
 | --- | --- | --- |
-| **1.12.5** | [Steel-Tide-v1.9.14.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.14/Steel-Tide-v1.9.14.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.14/Steel-Tide-v1.9.14.zip.sha256) |
+| **1.12.6** | [Steel-Tide-v1.9.15.zip](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.15/Steel-Tide-v1.9.15.zip) | [SHA-256](https://github.com/onreq/send-more-men-steel-tide/raw/main/downloads/v1.9.15/Steel-Tide-v1.9.15.zip.sha256) |
 
 ## Install or update
 
@@ -53,7 +53,7 @@ Keep your existing Workshop subscription. The preset uses 13 population slots, i
 同时还带来了多种火力配置各异的科幻载具！  
 除了悬浮坦克，还有能自己走动的榴弹炮、攻城炮和火箭巢！
 
-本模组适用于 Windows Steam 版单机自定义战斗。请按[下载表](#downloads)选择安装包。游戏 **1.12.5** 对应 **v1.9.14**。
+本模组适用于 Windows Steam 版单机自定义战斗。请按[下载表](#downloads)选择安装包。游戏 **1.12.6** 对应 **v1.9.15**。
 
 **语言支持**　9 种载具的名称、技能说明和胜负提示随游戏语言显示简体中文或英文。安装器菜单、校验结果和报错均有中英文。
 
@@ -68,7 +68,7 @@ Keep your existing Workshop subscription. The preset uses 13 population slots, i
 
 ### 更新记录
 
-- **v1.9.14** 适配游戏 1.12.5。开启「有限弹药」后，步战车后门下来的 3 名步兵每人带 120 发子弹。坦克、机甲和直升机仍按各自的装填节奏开火。
+- **v1.9.15** 适配游戏 1.12.6。直升机会占用战场名额，援军系统也会把它们计入初始兵力。只派直升机打头阵时，后续部队仍按设定的条件进场。开启「有限弹药」后，步战车后门下来的 3 名步兵每人带 120 发子弹。坦克、机甲和直升机仍按各自的装填节奏开火。
 
 
 
